@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Squishy DIY · Мастерская</title>
+<link rel="stylesheet" href="gallery.css">
+<script defer src="scenes.config.js"></script>
+<script defer src="gallery.js"></script>
+</head>
+<body>
+<header>
+ <div class="brand"><div class="mark" aria-hidden="true">♥</div><h1>Squishy DIY</h1></div>
+ <button class="accent" id="start">Пройти оба заказа <span aria-hidden="true">→</span></button>
+</header>
+<nav id="tabs" aria-label="Сцены"></nav>
+<main id="boards"></main>
+<dialog id="lightbox" aria-label="Просмотр макета">
+ <div class="preview">
+   <div id="frame">
+    <img id="shot" draggable="false" alt="">
+    <div id="buttons"></div>
+   </div>
+   <div class="side">
+    <div class="topline"><span id="chapter"></span><button aria-label="Закрыть" id="close">×</button></div>
+    <h2 id="caption" aria-live="polite"></h2>
+    <p id="hint"></p>
+    <div id="links"></div>
+    <div class="controls">
+     <button id="prev" aria-label="Назад">←</button><button id="next" class="accent">Дальше →</button>
+     <a id="raw" target="_blank" rel="noopener" aria-label="Открыть изображение в полном размере" title="Открыть изображение">↗</a>
+    </div>
+    <small>Нажимайте на кнопки в макете или листайте стрелками. Esc закроет просмотр.</small>
+   </div>
+ </div>
+</dialog>
+</body>
+</html>
